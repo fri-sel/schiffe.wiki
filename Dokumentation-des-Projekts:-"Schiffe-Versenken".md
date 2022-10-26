@@ -31,22 +31,23 @@
 * Check ob an bestimmter Stelle schon ein Schiff platziert wurde
 * Check ob Schiffe über das Spielfeld hinausragen
 * Spielende wenn alle Schiffe zerstört wurden
+* Erweiterung der Dokumentation 
 
 
 **Mittwoch 26.10.2022:**
 
 * Optimierungen (Texte, Statistiken, Verschönerungen)
 * Bug fixes
-*  
-*  
-
+* 
+* hinzufügen einer Anleitung
+* Erweiterung der Dokumentation 
 
 **Donnerstag 27.10.2022:**
 
 * 
 * 
 * 
-* 
+* Erweiterung der Dokumentation 
 
 
 **Freitag 28.10.2022:**
@@ -54,7 +55,7 @@
 * 
 * 
 * 
-* 
+* Erweiterung der Dokumentation 
 
 # Endergebnis
 * 
