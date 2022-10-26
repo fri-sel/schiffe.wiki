@@ -27,6 +27,7 @@
 * Einzelschuss auf eine angegebene Position
 * Automatische Schüsse auf zufällige Positionen
 * Check ob an bestimmter Stelle schon ein Schiff platziert wurde
+* Check ob Schiffe über das Spielfeld hinausragen
 * Spielende wenn alle Schiffe zerstört wurden
 
 
