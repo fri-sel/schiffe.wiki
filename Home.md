@@ -1,6 +1,6 @@
 **Willkommen im "Schiffe Versenken" Wiki**
 
-_dokumentiert von Fritz Seltmann_
+> * _dokumentiert von Fritz Seltmann_
 
 # Gruppenmitglieder
 
