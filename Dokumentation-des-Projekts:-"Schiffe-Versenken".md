@@ -10,7 +10,7 @@
 
 # Sprache
 
-* Python 3.10.8
+* Python 3.10.8 in Visual Studio Code
 
 
 <h1>Zeitplan</h1>
