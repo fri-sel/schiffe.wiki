@@ -1,0 +1,34 @@
+**Willkommen im Schiffe Wiki**
+
+# Gruppenmitglieder
+
+* Paul Noack (Gruppenleiter)
+* Leon Albert
+* Fritz Seltmann
+
+
+
+<h1>Zeitplan</h1>
+
+**Montag 24.10.2022:**
+
+* Planung des Projekts,
+* Rahmenbedingungen (Sprache, Feldgröße, Schiffanzahl, Schiffarten, etc.) festlegen
+* Aufgaben verteilen
+* Klasse Spielfeld und Klasse Schiff anlegen
+
+
+**Dienstag 25.10.2022:**
+
+* Schiffe mit Längenangabe und Postion durch Nutzereingabe hinzufügen
+* Einzelschuss auf eine angegebene Position
+* Automatische Schüsse auf zufällige Positionen
+
+
+**Mittwoch 26.10.2022:**
+
+
+**Donnerstag 27.10.2022:**
+
+
+**Freitag 26.10.2022:**
