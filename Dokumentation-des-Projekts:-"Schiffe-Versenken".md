@@ -35,9 +35,9 @@
 
 **Mittwoch 26.10.2022:**
 
-* Optimierungen
-* 
-* 
+* Optimierungen (Texte, Statistiken, Verschönerungen)
+* Bug fixes
+*  
 *  
 
 
