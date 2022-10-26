@@ -6,6 +6,9 @@
 * Leon Albert
 * Fritz Seltmann
 
+# Sprache
+
+* Python 3.10.8
 
 
 <h1>Zeitplan</h1>
