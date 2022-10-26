@@ -6,6 +6,12 @@
 * Du musst die gegnerische Schiffsflotte versenken!
 
 ### Wie startet man das Spiel:
+**Wähle einen Spielmodus:**
+
+1. Singelshoot
+2. Autoshoot
+
+
 
 ### Wie funktioniert das Spiel:
 
