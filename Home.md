@@ -1,4 +1,4 @@
-**Willkommen im Schiffe Wiki**
+**Willkommen im "Schiffe Versenken" Wiki**
 
 # Gruppenmitglieder
 
