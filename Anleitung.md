@@ -2,3 +2,8 @@
 
 ***
 
+## Wie startet man das Spiel:
+
+## Wie funktioniert das Spiel:
+
+## Wie gewinnt man das Spiel:
