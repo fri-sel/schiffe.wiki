@@ -35,8 +35,23 @@
 
 **Mittwoch 26.10.2022:**
 
+* Optimierungen
+* 
+* 
+*  
+
 
 **Donnerstag 27.10.2022:**
 
+* 
+* 
+* 
+* 
+
 
 **Freitag 28.10.2022:**
+
+* 
+* 
+* 
+* 
