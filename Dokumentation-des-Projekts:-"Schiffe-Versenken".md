@@ -41,6 +41,8 @@
 * automatisches Hinzufügen der Schiffe auf das Spielfeld
 * hinzufügen einer Anleitung
 * Erweiterung der Dokumentation 
+* Spielvorschau
+* Spieleinstellungen
 
 **Donnerstag 27.10.2022:**
 
