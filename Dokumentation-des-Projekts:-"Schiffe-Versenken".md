@@ -43,6 +43,7 @@
 * Erweiterung der Dokumentation 
 * Spielvorschau
 * Spieleinstellungen
+* Eingabe von Kleinbuchstaben möglich
 
 **Donnerstag 27.10.2022:**
 
