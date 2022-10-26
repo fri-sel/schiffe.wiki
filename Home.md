@@ -23,6 +23,8 @@
 * Schiffe mit Längenangabe und Postion durch Nutzereingabe hinzufügen
 * Einzelschuss auf eine angegebene Position
 * Automatische Schüsse auf zufällige Positionen
+* Check ob an bestimmter Stelle schon ein Schiff platziert wurde
+* Spielende wenn alle Schiffe zerstört wurden
 
 
 **Mittwoch 26.10.2022:**
