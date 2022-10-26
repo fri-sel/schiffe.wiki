@@ -38,7 +38,7 @@
 
 * Optimierungen (Texte, Statistiken, Verschönerungen)
 * Bug fixes
-* 
+* automatisches Hinzufügen der Schiffe auf das Spielfeld
 * hinzufügen einer Anleitung
 * Erweiterung der Dokumentation 
 
