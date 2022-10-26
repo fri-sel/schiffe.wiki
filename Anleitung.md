@@ -2,6 +2,9 @@
 
 ***
 
+### Ziel des Spiels:
+* Du musst die gegnerische Schiffsflotte versenken!
+
 ### Wie startet man das Spiel:
 
 ### Wie funktioniert das Spiel:
