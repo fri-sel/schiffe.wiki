@@ -8,13 +8,14 @@
 ### Wie startet man das Spiel:
 **Wähle einen Spielmodus:**
 
-1. Singelshoot
-2. Autoshoot
-
 <ul>
-<li>Test
+<li> Singleplayer
 <ul>
-<li>test</li>
+<li>Singleshoot</li>
+<li>Autoshoot</li>
+</ul>
+</li>
+</ul>
 
 ### Wie funktioniert das Spiel:
 
