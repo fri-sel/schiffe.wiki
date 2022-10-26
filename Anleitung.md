@@ -7,3 +7,4 @@
 ## Wie funktioniert das Spiel:
 
 ## Wie gewinnt man das Spiel:
+* Es müssen alle Schiffe vollständig zerstört werden
