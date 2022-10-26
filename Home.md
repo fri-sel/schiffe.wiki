@@ -1,5 +1,7 @@
 **Willkommen im "Schiffe Versenken" Wiki**
 
+_dokumentiert von Fritz Seltmann_
+
 # Gruppenmitglieder
 
 * Paul Noack (Gruppenleiter)
