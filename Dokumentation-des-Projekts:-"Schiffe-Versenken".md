@@ -37,14 +37,14 @@
 ### **Mittwoch 26.10.2022:**
 
 * Optimierungen (Texte, Statistiken, Verschönerungen)
-* Bug fixes
+* Fehlerbehebung
 * automatisches Hinzufügen der Schiffe auf das Spielfeld
 * hinzufügen einer Anleitung
 * Erweiterung der Dokumentation 
 * Spielvorschau
 * Spieleinstellungen
 * Eingabe von Kleinbuchstaben möglich
-* Sandbox Modus
+* Sandkasten Modus
 * Erstellung eines Menüs
 * Ferstigstellung des Einzelspielermodus
 
@@ -53,7 +53,7 @@
 
 * Wiederholung einer Abfrage bei falscher Eingabe (kein Absturz mehr)
 * beginn der Arbeit an einem Multiplayer
-* 
+* Fehlerbehebung
 * Erweiterung der Dokumentation 
 
 
