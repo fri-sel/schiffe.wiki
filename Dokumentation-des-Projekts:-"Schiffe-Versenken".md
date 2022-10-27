@@ -15,7 +15,7 @@
 
 <h1>Zeitplan</h1>
 
-**Montag 24.10.2022:**
+### **Montag 24.10.2022:**
 
 * Planung des Projekts,
 * Rahmenbedingungen (Sprache, Feldgröße, Schiffanzahl, Schiffarten, etc.) festlegen
@@ -23,7 +23,7 @@
 * Klasse Spielfeld und Klasse Schiff anlegen
 
 
-**Dienstag 25.10.2022:**
+### **Dienstag 25.10.2022:**
 
 * Schiffe mit Längenangabe und Postion durch Nutzereingabe hinzufügen
 * Einzelschuss auf eine angegebene Position
@@ -34,7 +34,7 @@
 * Erweiterung der Dokumentation 
 
 
-**Mittwoch 26.10.2022:**
+### **Mittwoch 26.10.2022:**
 
 * Optimierungen (Texte, Statistiken, Verschönerungen)
 * Bug fixes
@@ -49,7 +49,7 @@
 * Ferstigstellung des Einzelspielermodus
 
 
-**Donnerstag 27.10.2022:**
+### **Donnerstag 27.10.2022:**
 
 * Wiederholung einer Abfrage bei falscher Eingabe (kein Absturz mehr)
 * 
@@ -57,7 +57,7 @@
 * Erweiterung der Dokumentation 
 
 
-**Freitag 28.10.2022:**
+### **Freitag 28.10.2022:**
 
 * 
 * 
