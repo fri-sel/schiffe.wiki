@@ -32,7 +32,7 @@
 <li>...</li>
 </ul>
 </li>
-<li> <b>Sandbox</b>
+<li> <b>Sandkasten</b>
 <ul>
 <li>Du kannst selbst Schiffe platzieren und diese abschießen</li>
 </ul>
