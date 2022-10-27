@@ -53,7 +53,7 @@
 
 * Wiederholung einer Abfrage bei falscher Eingabe (kein Absturz mehr)
 * beginn der Arbeit an einem Multiplayer
-* Fehlerbehebung
+* Abfangen von "falschen" Eingaben
 * Erweiterung der Dokumentation 
 
 
