@@ -51,8 +51,8 @@
 
 ### **Donnerstag 27.10.2022:**
 
-* Wiederholung einer Abfrage bei falscher Eingabe (kein Absturz mehr)
-* beginn der Arbeit an einem Multiplayer
+* Beginn der Arbeit an einem Multiplayer
+* Anpassung von Funktionen für Multiplayer
 * Abfangen von "falschen" Eingaben
 * Erweiterung der Dokumentation 
 
