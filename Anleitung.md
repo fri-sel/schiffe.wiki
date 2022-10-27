@@ -34,10 +34,16 @@
 </li>
 <li> <b>Sandbox</b>
 <ul>
-<li>Zeigt eine Vorschau des Spielablaufs</li>
+<li>Du kannst selbst Schiffe platzieren und diese abschießen</li>
+</ul>
+</li>
+<li> <b>Spielvorführung</b>
+<ul>
+<li>Zeigt dir einen möglichen Spielablauf bzw. wie ein Bot auf das Spielfeld mit den Schiffen schießt.</li>
 </ul>
 </li>
 </ul>
+
 
 ### Wie gewinnt man das Spiel:
 * Es müssen alle Schiffe vollständig zerstört werden.
