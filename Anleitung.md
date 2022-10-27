@@ -18,7 +18,7 @@
 **Wähle einen Spielmodus:**
 
 <ul>
-<li> Singleplayer
+<li> <b>Singleplayer</b>
 <ul>
 <li>Singleshoot </li>
 <ul>
@@ -26,20 +26,18 @@
 <li>Dies wird solange wiederholt bis alle Schiffe versenkt wurden
 </ul>
 </li>
-<li> Multiplayer
+<li> <b>Multiplayer</b>
 <ul>
 <li>...</li>
 <li>...</li>
 </ul>
 </li>
-<li> Sandbox
+<li> <b>Sandbox</b>
 <ul>
 <li>Zeigt eine Vorschau des Spielablaufs</li>
 </ul>
 </li>
 </ul>
-
-### Wie funktioniert das Spiel:
 
 ### Wie gewinnt man das Spiel:
 * Es müssen alle Schiffe vollständig zerstört werden.
