@@ -44,6 +44,10 @@
 * Spielvorschau
 * Spieleinstellungen
 * Eingabe von Kleinbuchstaben möglich
+* Sandbox Modus
+* Erstellung eines Menüs
+* Ferstigstellung des Einzelspielermodus
+
 
 **Donnerstag 27.10.2022:**
 
