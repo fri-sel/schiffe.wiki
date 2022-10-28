@@ -62,9 +62,10 @@
 * Vervollständigung der Anleitung
 * Player vs. Player Modus fertigstellen 
 * Anleitung in Spiel implementieren
-* ...
-* ...
-* ...
-* Erweiterung der Dokumentation 
-* Präsentation des Endergebnis
+* Bug fixes
+* visuelle Verbesserungen
+* Code Optimierung
+* Abfangen falscher Eingaben
+* Letzte Änderung Dokumentation 
+
 
