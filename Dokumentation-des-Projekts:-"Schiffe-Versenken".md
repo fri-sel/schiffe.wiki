@@ -1,6 +1,6 @@
 **Willkommen im "Schiffe Versenken" Wiki**
 
-> * _dokumentiert von Fritz Seltmann_
+> _dokumentiert von Fritz Seltmann_
 
 # Gruppenmitglieder
 
@@ -59,9 +59,12 @@
 
 ### **Freitag 28.10.2022:**
 
-* 
+* Vervollständigung der Anleitung
 * Player vs. Player Modus fertigstellen 
 * Anleitung in Spiel implementieren
+* ...
+* ...
+* ...
 * Erweiterung der Dokumentation 
 * Präsentation des Endergebnis
 
