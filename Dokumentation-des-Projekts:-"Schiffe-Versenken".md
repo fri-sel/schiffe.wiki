@@ -60,10 +60,8 @@
 ### **Freitag 28.10.2022:**
 
 * 
-* 
-* 
+* Player vs. Player Modus fertigstellen 
+* Anleitung in Spiel implementieren
 * Erweiterung der Dokumentation 
-
-# Endergebnis
-* 
+* Präsentation des Endergebnis
 
