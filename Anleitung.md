@@ -18,6 +18,24 @@
 * Das Spiel endet, wenn alle Schiffe einer Seite zerstört wurden.
 
 ## Wie funktioniert das Spiel:
+
+**Allgemein:**
+<ul>
+<li>Mit der Eingabe von Zahlen können die entsprechenden Menüpunkte gewählt werden.
+<li>Das Feld auf was du schißen möchtest wählst du mit einem Buchstaben(A-J) und einer Zahl(1-10):
+<ul>
+<li>Die Buchstaben stehen dabei für die x-Achse
+<li>Die Zahlen repräsentieren die y-Achse
+</ul>
+</li>
+<li> Schiffe können je nach gewähltem Spielmodus automatisch erstellt werden oder auch selbst platziert werden.
+<ul>
+<li>Sollen schiffe selbst platziert werden, kannst du aus vier verschiedenen Schiffsarten bzw. Schiffslängen wählen (1er, 2er, 3er, 4er).
+<li>Zusätlich musst du eine Koordinate sowie eine Richtung (rechts, links, unten, oben) für die Platzierung der Schiffe wählen
+</ul>
+</li>
+</ul>
+
 **Wähle einen Spielmodus:**
 
 <ul>
