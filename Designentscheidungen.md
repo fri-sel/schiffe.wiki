@@ -6,3 +6,4 @@
 * Für die Schiffe wurde "🚢" als Symbol gewöhlt. Das trägt zu einer verbesserten Veranschaulichung bei.
 * Ein beschossenes Feld wird ohne Symbol als "&nbsp;" ausgegeben. Das dient zur Übersichtlichkeit, welche Felder bereits beschossen wurden und welche nicht.
 * Ein getroffenes Schiff wird mit "❌" gekennzeichnet. Damit wird deutlich wo genau Treffer erzielt worden sind.
+* Ausgabe bestimmter Nachrichten in verschiedenen Farben, um beispielsweise einen Treffer oder einen Schuss ins leere deutlich zu machen.
