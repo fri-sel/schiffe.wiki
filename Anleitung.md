@@ -30,8 +30,12 @@
 </li>
 <li> Schiffe können je nach gewähltem Spielmodus automatisch erstellt werden oder auch selbst platziert werden.
 <ul>
-<li>Sollen schiffe selbst platziert werden, kannst du aus vier verschiedenen Schiffsarten bzw. Schiffslängen wählen (1er, 2er, 3er, 4er).
-<li>Zusätlich musst du eine Koordinate sowie eine Richtung (rechts, links, unten, oben) für die Platzierung der Schiffe wählen
+<li>Sollen schiffe selbst platziert werden, kannst du aus vier verschiedenen Schiffsarten bzw. Schiffslängen wählen.
+<ul>
+<li>1er Schiffe, 2er Schiffe, 3er Schiffe, 4er Schiffe
+</ul>
+</li>
+<li>Zusätlich musst du eine Koordinate sowie eine Richtung (rechts, links, unten, oben) für die Platzierung der Schiffe wählen.
 </ul>
 </li>
 </ul>
