@@ -17,7 +17,7 @@
 
 ### **Montag 24.10.2022:**
 
-* Planung des Projekts,
+* Planung des Projekts
 * Rahmenbedingungen (Sprache, Feldgröße, Schiffanzahl, Schiffarten, etc.) festlegen
 * Aufgaben verteilen
 * Klasse Spielfeld und Klasse Schiff anlegen
