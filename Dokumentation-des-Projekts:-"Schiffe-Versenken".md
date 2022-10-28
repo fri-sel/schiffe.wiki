@@ -1,4 +1,4 @@
-**Willkommen im "Schiffe Versenken" Wiki**
+**Willkommen in der "Schiffe Versenken" Dokumentation**
 
 > _dokumentiert von Fritz Seltmann_
 
