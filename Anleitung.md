@@ -1,7 +1,5 @@
 # Dies ist die Anleitung für unser "Schiffe Versenken" Spiel
 
-***
-
 ## Woraus sich das Spiel zusammensetz:
 * Dem 10x10 Spielfeld
 * Singleplayer
