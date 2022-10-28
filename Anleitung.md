@@ -51,7 +51,8 @@
 <ul>
 <li>Dieser Spielmodus funktioniert genau so wie der Singleplayer, nur dass du hier gegen einen Bot spielst. </li>
 <li>Bedeutet in diesem Modus kannst du auch verlieren. </li>
-<li>Desweiteren hast du die Wahl deine Schiffe manuell zu wählen/platzieren oder diese automatisch platzieren zu lassen. </li>
+<li>Du hast die Wahl deine Schiffe manuell zu wählen/platzieren oder diese automatisch platzieren zu lassen. </li>
+<li>Außerdem kannst du aus verschiedenen Bot-Schwierigkeiten wählen (1,2,3).</li>
 </ul>
 </li>
 <li> <b>Player vs. Player</b>
