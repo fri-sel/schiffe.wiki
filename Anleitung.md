@@ -2,34 +2,42 @@
 
 ***
 
-### Woraus das Spiel zusammensetz:
+## Woraus sich das Spiel zusammensetz:
 * Dem 10x10 Spielfeld
 * Singleplayer
-* Mulitplayer
-* Singleshoot-Modus
-* Sandbox-Modus
+* Player vs. Bot
+* Player vs. Player
+* Sandkasten
+* Spielvorführung
+* Anleitung
 * verschiedenen Bootsarten bzw. Größen
 * Einstellungen
 
-### Ziel des Spiels:
-* Du musst die gegnerische Schiffsflotte versenken!
+## Ziel des Spiels:
+* Du musst die gegnerische Schiffsflotte versenken, bevor deine eigene Flotte versenkt wird!
+* Das Spiel endet, wenn alle Schiffe einer Seite zerstört wurden.
 
-### Wie startet man das Spiel:
+## Wie funktioniert das Spiel:
 **Wähle einen Spielmodus:**
 
 <ul>
 <li> <b>Singleplayer</b>
 <ul>
-<li>Singleshoot </li>
-<ul>
 <li>Du wählst ein bestimmtest Feld aus, auf was du schießen möchtest um ein Schiff zu treffen.
 <li>Dies wird solange wiederholt bis alle Schiffe versenkt wurden
 </ul>
 </li>
-<li> <b>Multiplayer</b>
+<li> <b>Player  vs. Bot</b>
 <ul>
-<li>...</li>
-<li>...</li>
+<li>Dieser Spielmodus funktioniert genau so wie der Singleplayer, nur dass due hier gegen einen Bot spielst. </li>
+<li>Bedeutet in diesem Modus kannst du auch verlieren. </li>
+<li>Desweiteren hast du die Wahl deine Schiffe selbst zu wählen und zu platzieren oder diese automatisch platzieren zu lassen. </li>
+</ul>
+</li>
+<li> <b>Player vs. Player</b>
+<ul>
+<li>Wenn du diesen Spielmoduswählst, kannst du gegen einen Freund dein können im Schiffe Versenken beweisen.</li>
+<li>Auch hier hast du die Möglichkeit zu wählen, ob du deine Schiffe selbst wählen und platzieren willst oder dies automatisch geschehen zu lassen.</li>
 </ul>
 </li>
 <li> <b>Sandkasten</b>
@@ -45,5 +53,3 @@
 </ul>
 
 
-### Wie gewinnt man das Spiel:
-* Es müssen alle Schiffe vollständig zerstört werden.
